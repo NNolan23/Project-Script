@@ -1,0 +1,47 @@
+{
+  "192.0.2.66": {
+    "abuseConfidenceScore": 92,
+    "countryCode": "ZZ",
+    "usageType": "Data Center/Web Hosting/Transit",
+    "isp": "Simulated Example Hosting",
+    "domain": "example.invalid",
+    "totalReports": 148,
+    "lastReportedAt": "2026-08-10T21:14:00Z"
+  },
+  "198.51.100.23": {
+    "abuseConfidenceScore": 67,
+    "countryCode": "ZZ",
+    "usageType": "Fixed Line ISP",
+    "isp": "Simulated Broadband Provider",
+    "domain": "example.invalid",
+    "totalReports": 18,
+    "lastReportedAt": "2026-08-08T13:20:00Z"
+  },
+  "203.0.113.200": {
+    "abuseConfidenceScore": 7,
+    "countryCode": "ZZ",
+    "usageType": "Organization",
+    "isp": "Simulated DNS Service",
+    "domain": "example.invalid",
+    "totalReports": 1,
+    "lastReportedAt": "2026-07-01T09:00:00Z"
+  },
+  "10.0.0.10": {
+    "abuseConfidenceScore": 0,
+    "countryCode": "",
+    "usageType": "Private network",
+    "isp": "Internal file server",
+    "domain": "internal.example",
+    "totalReports": 0,
+    "lastReportedAt": ""
+  },
+  "127.0.0.1": {
+    "abuseConfidenceScore": 0,
+    "countryCode": "",
+    "usageType": "Loopback",
+    "isp": "Local host",
+    "domain": "localhost",
+    "totalReports": 0,
+    "lastReportedAt": ""
+  }
+}

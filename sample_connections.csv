@@ -1,0 +1,6 @@
+timestamp_utc,hostname,local_address,local_port,remote_address,remote_port,state,owning_process_id,process_name,process_path,process_sha256,process_start_time_utc,collector_elevated
+2026-08-13T18:05:00Z,LAB-WS01,10.0.0.25,49732,192.0.2.66,4444,Established,4321,powershell,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,SIMULATED,2026-08-13T18:01:11Z,True
+2026-08-13T18:05:00Z,LAB-WS01,10.0.0.25,50120,198.51.100.23,443,Established,5512,updater,C:\ProgramData\ContosoUpdater\updater.exe,SIMULATED,2026-08-13T17:59:42Z,True
+2026-08-13T18:05:00Z,LAB-WS01,10.0.0.25,53214,203.0.113.200,53,Established,1196,svchost,C:\Windows\System32\svchost.exe,SIMULATED,2026-08-13T09:00:02Z,True
+2026-08-13T18:05:00Z,LAB-WS01,10.0.0.25,49811,10.0.0.10,445,Established,4,System,,SIMULATED,2026-08-13T08:59:55Z,True
+2026-08-13T18:05:00Z,LAB-WS01,127.0.0.1,8080,127.0.0.1,49700,Established,7650,python,C:\Users\student\project\.venv\Scripts\python.exe,SIMULATED,2026-08-13T18:03:17Z,True
